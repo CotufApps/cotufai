@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://cotufapps.github.io/cotufai/sitemap.xml
